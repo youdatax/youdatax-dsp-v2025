@@ -2,7 +2,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.youdatax.dsp</groupId>
   <artifactId>youdatax-dsp-v2025-catalog-service-transform</artifactId>
-  <version>0.0.4-SNAPSHOT</version>
+  <version>0.1.5-SNAPSHOT</version>
   <name>yospace-dsp-catalog-transform-2025</name>
   <description>yospace-dsp-catalog-transform-2025</description>
   
@@ -25,8 +25,8 @@
 <!--    api(project(":data-protocols:dsp:dsp-2025:dsp-spi-2025"))-->
       <dependency>
         <groupId>org.youdatax.dsp</groupId>
-        <artifactId>youdatax-dsp-v2025-core-spi</artifactId>
-        <version>0.0.4-SNAPSHOT</version>
+        <artifactId>youdatax-dsp-core-spi-v2025</artifactId>
+        <version>0.1.5.0</version>
       </dependency>
 <!--    implementation(project(":core:common:lib:transform-lib"))-->
       <dependency>
