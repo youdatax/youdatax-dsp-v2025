@@ -11,25 +11,25 @@
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-web</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>   
 <!--    api(project(":spi:control-plane:transfer-spi"))-->
       <dependency>
         <groupId>org.youdatax.controlp</groupId>
         <artifactId>youdatax-control-plane-spi-transfer</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>       
 <!--    api(project(":spi:control-plane:control-plane-spi"))-->
        <dependency>
         <groupId>org.youdatax.controlp</groupId>
         <artifactId>youdatax-control-plane-spi</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>      
 <!--    api(project(":data-protocols:dsp:dsp-spi"))-->
       <dependency>
         <groupId>org.youdatax.dsp</groupId>
-        <artifactId>youdatax-dsp-core-spi</artifactId>
-        <version>0.0.4.0</version>
+        <artifactId>youdatax-dsp-core-spi-common</artifactId>
+        <version>0.1.5.0</version>
       </dependency>       
 <!--    api(project(":data-protocols:dsp:dsp-2025:dsp-spi-2025"))-->
       <dependency>
@@ -41,25 +41,25 @@
       <dependency>
         <groupId>org.youdatax.dsp</groupId>
         <artifactId>youdatax-dsp-core-spi-http</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>   
 <!--    implementation(project(":spi:common:json-ld-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-json-ld</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>       
 <!--    implementation(project(":data-protocols:dsp:dsp-lib:dsp-transfer-process-lib:dsp-transfer-process-validation-lib"))-->
       <dependency>
         <groupId>org.youdatax.dsp</groupId> 
-        <artifactId>youdatax-dsp-core-transfer-process-lib-validation</artifactId>  
-        <version>0.0.4.0</version>
+        <artifactId>youdatax-dsp-core-transfer-lib-validation</artifactId>  
+        <version>0.1.5.0</version>
       </dependency>       
 <!--    implementation(project(":data-protocols:dsp:dsp-lib:dsp-transfer-process-lib:dsp-transfer-process-http-api-lib"))-->
       <dependency>
         <groupId>org.youdatax.dsp</groupId>
-        <artifactId>youdatax-dsp-core-transfer-process-lib-http-api</artifactId> 
-        <version>0.0.4.0</version>
+        <artifactId>youdatax-dsp-core-transfer-lib-http-api</artifactId> 
+        <version>0.1.5.0</version>
       </dependency>       
 <!--    implementation(project(":extensions:common:http:lib:jersey-providers-lib"))-->
       <dependency>
