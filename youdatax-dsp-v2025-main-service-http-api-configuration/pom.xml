@@ -11,43 +11,43 @@
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-common</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>
 <!--    api(project(":spi:common:web-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-web</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>    
 <!--    api(project(":data-protocols:dsp:dsp-spi"))-->
       <dependency>
         <groupId>org.youdatax.dsp</groupId>
-        <artifactId>youdatax-dsp-core-spi</artifactId>
-        <version>0.0.4.0</version>
+        <artifactId>youdatax-dsp-core-spi-common</artifactId>
+        <version>0.1.5.0</version>
       </dependency>    
 <!--    api(project(":data-protocols:dsp:dsp-2025:dsp-spi-2025"))-->
       <dependency>
         <groupId>org.youdatax.dsp</groupId>
-        <artifactId>youdatax-dsp-v2025-core-spi</artifactId>
-        <version>0.0.4-SNAPSHOT</version>
+        <artifactId>youdatax-dsp-core-spi-v2025</artifactId>
+        <version>0.1.5.0</version>
       </dependency>    
 <!--    api(project(":data-protocols:dsp:dsp-http-spi"))-->
       <dependency>
         <groupId>org.youdatax.dsp</groupId>
         <artifactId>youdatax-dsp-core-spi-http</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>
 <!--    implementation(project(":core:common:lib:transform-lib"))-->
       <dependency>
         <groupId>org.youdatax.common</groupId>
         <artifactId>youdatax-common-lib-transform</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>    
 <!--    implementation(project(":core:control-plane:control-plane-transform"))-->
       <dependency>
         <groupId>org.youdatax.controlp</groupId>
         <artifactId>youdatax-control-plane-lib-transform</artifactId>
-        <version>0.0.4.2</version>
+        <version>0.1.5.0</version>
       </dependency>
       
 <!--    testImplementation(project(":core:common:junit"))  -->

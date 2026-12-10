@@ -10,38 +10,38 @@
 <!--    api(project(":data-protocols:dsp:dsp-spi"))-->
       <dependency>
         <groupId>org.youdatax.dsp</groupId>
-        <artifactId>youdatax-dsp-core-spi</artifactId>
-        <version>0.0.4.0</version>
+        <artifactId>youdatax-dsp-core-spi-common</artifactId>
+        <version>0.1.5.0</version>
       </dependency>
 <!--    api(project(":data-protocols:dsp:dsp-2025:dsp-spi-2025"))-->
       <dependency>
         <groupId>org.youdatax.dsp</groupId>
-        <artifactId>youdatax-dsp-v2025-core-spi</artifactId>
-        <version>0.0.4-SNAPSHOT</version>
+        <artifactId>youdatax-dsp-core-spi-v2025</artifactId>
+        <version>0.1.5.0</version>
       </dependency>    
 <!--    api(project(":data-protocols:dsp:dsp-http-spi"))-->
       <dependency>
         <groupId>org.youdatax.dsp</groupId>
         <artifactId>youdatax-dsp-core-spi-http</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>    
  <!--   api(project(":spi:common:core-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-common</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>    
 <!--    api(project(":spi:common:web-spi"))-->
       <dependency>
         <groupId>org.youdatax.core</groupId>
         <artifactId>youdatax-core-spi-web</artifactId>
-        <version>0.0.3.0</version>
+        <version>0.1.4.0</version>
       </dependency>    
 <!--    api(project(":spi:control-plane:control-plane-spi"))-->
       <dependency>
         <groupId>org.youdatax.controlp</groupId>
         <artifactId>youdatax-control-plane-spi</artifactId>
-        <version>0.0.4.0</version>
+        <version>0.1.5.0</version>
       </dependency>    
 <!--    api(project(":extensions:common:json-ld"))
       <dependency>
@@ -52,14 +52,14 @@
 <!--    implementation(project(":data-protocols:dsp:dsp-lib:dsp-negotiation-lib:dsp-negotiation-validation-lib"))-->
       <dependency>
         <groupId>org.youdatax.dsp</groupId> 
-        <artifactId>youdatax-dsp-core-negotiation-lib-validation</artifactId>
-        <version>0.0.4.0</version>
+        <artifactId>youdatax-dsp-core-contract-lib-validation</artifactId>
+        <version>0.1.5.0</version>
       </dependency>    
 <!--    implementation(project(":data-protocols:dsp:dsp-lib:dsp-negotiation-lib:dsp-negotiation-http-api-lib"))-->
       <dependency>
         <groupId>org.youdatax.dsp</groupId>
-        <artifactId>youdatax-dsp-core-negotiation-lib-http-api</artifactId>  
-        <version>0.0.4.0</version>
+        <artifactId>youdatax-dsp-core-contract-lib-http-api</artifactId>  
+        <version>0.1.5.0</version>
       </dependency>    
 <!--    implementation(project(":extensions:common:http:lib:jersey-providers-lib"))-->
       <dependency>
